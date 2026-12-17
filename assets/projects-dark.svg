@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 52" width="846" height="52" role="img" aria-label="projects"><style>text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:14px}.b{font-weight:700}
+.p,.s,.t,.n{animation:18s infinite backwards}
+.p{animation-name:p;transform-box:fill-box;transform-origin:center}.s{animation-name:s}.t{animation-name:t}.n{animation-name:n;opacity:0}
+@keyframes p{0%{opacity:0;transform:scale(.2)}2.5%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:scale(.2)}}
+@keyframes s{0%{opacity:0;transform:translateY(-46px)}2.5%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
+@keyframes t{0%{opacity:0;transform:translateX(-8px)}3%,92%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
+@keyframes n{0%{opacity:0}1.5%,4%{opacity:1}8%,100%{opacity:0}}
+@keyframes k{50%{opacity:.25}}.k{animation:k 1.6s infinite}
+@media(prefers-reduced-motion:reduce){.p,.s,.t,.n,.k,.c{animation:none!important}}</style><rect x="0.5" y="0.5" width="845" height="51" rx="10" fill="#110506" stroke="#32130f"/><rect x="24" y="21" width="12" height="12" rx="2" fill="#f0473d" class="k"/><text x="46" y="32" fill="#f4ece9" style="font-size:16px;" xml:space="preserve"><tspan fill="#f4ece9" font-weight="700">projects</tspan><tspan fill="#b09c98">  ls ~/work --pinned</tspan></text></svg>
